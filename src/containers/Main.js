@@ -1,44 +1,41 @@
-import React, {useState} from "react";
-import Nav from "../components/nav/Nav";
-import Hero from "./hero/Hero";
-import Readings from "./readings/Readings";
+import React, {useEffect} from "react";
+import Rail from "../components/rail/Rail";
 import About from "./about/About";
-import SkillsRows from "./skillsRows/SkillsRows";
-import ExperienceTabs from "./experienceTabs/ExperienceTabs";
-import WorkShowcase from "./workShowcase/WorkShowcase";
+import Experience from "./experience/Experience";
+import Work from "./work/Work";
+import Stack from "./stack/Stack";
 import ContactSection from "./contactSection/ContactSection";
 import FooterNew from "../components/footerNew/FooterNew";
 import {StyleProvider} from "../contexts/StyleContext";
 import {useLocalStorage} from "../hooks/useLocalStorage";
-import {useScrollReveal} from "../hooks/useScrollReveal";
 import "../theme.scss";
 
 const Main = () => {
   const darkPref = window.matchMedia("(prefers-color-scheme: dark)");
   const [isDark, setIsDark] = useLocalStorage("isDark", darkPref.matches);
-  const [themeVersion, setThemeVersion] = useState(0);
 
-  useScrollReveal([themeVersion]);
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+  }, [isDark]);
 
-  const changeTheme = () => {
-    setIsDark(!isDark);
-    setThemeVersion(v => v + 1);
-  };
+  const changeTheme = () => setIsDark(!isDark);
 
   return (
     <StyleProvider value={{isDark, changeTheme}}>
-      <div className={`site ${isDark ? "dark-mode" : ""}`}>
-        <Nav />
-        <main>
-          <Hero />
-          <Readings />
-          <WorkShowcase />
-          <ExperienceTabs />
-          <SkillsRows />
-          <About />
-          <ContactSection />
-        </main>
-        <FooterNew />
+      <div className="site">
+        <div className="shell">
+          <Rail />
+          <div className="col">
+            <main>
+              <About />
+              <Experience />
+              <Work />
+              <Stack />
+              <ContactSection />
+            </main>
+            <FooterNew />
+          </div>
+        </div>
       </div>
     </StyleProvider>
   );

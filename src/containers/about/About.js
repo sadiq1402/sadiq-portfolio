@@ -1,23 +1,36 @@
 import React from "react";
 import {about} from "../../portfolio";
-import portrait from "../../assets/images/sadiq-portrait.jpg";
 import "./About.scss";
 
+const Lead = ({text, highlight}) => {
+  const i = text.indexOf(highlight);
+  if (i === -1) return <p>{text}</p>;
+  return (
+    <p>
+      {text.slice(0, i)}
+      <mark>{highlight}</mark>
+      {text.slice(i + highlight.length)}
+    </p>
+  );
+};
+
 const About = () => (
-  <section className="section section--band" id="about">
-    <div className="container about__grid">
-      <figure className="about__photo">
-        <img src={portrait} alt="Sadiq Hasan" width="800" height="1067" loading="lazy" />
-      </figure>
-      <div className="about__copy">
-        <h2 className="about__lead">{about.lead}</h2>
-        <div className="about__body">
-          {about.paragraphs.map(p => (
-            <p key={p.slice(0, 24)}>{p}</p>
-          ))}
+  <section className="about" id="about" aria-labelledby="about-title">
+    <h2 className="label" id="about-title">
+      About
+    </h2>
+    <Lead text={about.lead} highlight={about.highlight} />
+    {about.paragraphs.map(p => (
+      <p key={p.slice(0, 24)}>{p}</p>
+    ))}
+    <dl className="proof">
+      {about.proof.map(item => (
+        <div key={item.unit}>
+          <dd className="proof__value">{item.value}</dd>
+          <dd className="proof__unit">{item.unit}</dd>
         </div>
-      </div>
-    </div>
+      ))}
+    </dl>
   </section>
 );
 

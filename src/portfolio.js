@@ -2,10 +2,10 @@ const greeting = {
   username: "Sadiq Hasan",
   logoInitials: "SH",
   location: "Pune, India",
-  title: "AI Engineer building Generative AI retrieval and agent systems that hold up in production.",
-  taglineLead: "AI Engineer",
-  taglineRest:
-    "building Generative AI retrieval and agent systems that hold up in production.",
+  role: "AI Engineer",
+  pitch: "I build voice and RAG agents that hold up in production.",
+  status: "Open to full-time roles and contract work",
+  title: "AI Engineer building voice and RAG agents that hold up in production.",
   resumeLink: "/resume.pdf"
 };
 
@@ -18,18 +18,24 @@ const socialMediaLinks = {
 
 const about = {
   lead:
-    "I build Generative AI systems — RAG pipelines, LLM agents, and the serverless infra that keeps them running at scale.",
+    "I'm an AI engineer at Vsynergize AI in Pune. I build voice agents over SIP, retrieval pipelines and the AWS backends that keep them running.",
+  highlight: "voice agents over SIP",
   paragraphs: [
-    "AI Engineer with production experience designing and shipping Generative AI and LLM-powered applications in Python. Undergraduate from IIT Madras.",
-    "Right now I'm building production AI agents at Vsynergize AI — prompt engineering, multi-provider LLM orchestration, and RAG-style retrieval pipelines on AWS Bedrock for real enterprise workflows.",
-    "Before that, I was a Generative AI Research Intern at Annam AI (IIT Ropar), building PRAGATI-AI to help farmers improve crop yield through pollination monitoring."
+    "Day to day that means SIP trunking, inbound and outbound calling, call transfers and DTMF on top of Plivo and LiveKit, with RAG-grounded answers and Langfuse tracing on every agent turn.",
+    "Before this I was a Generative AI research intern at Annam AI, IIT Ropar. I did my BSc in Data Science at IIT Madras."
+  ],
+  proof: [
+    {value: "1000+", unit: "concurrent interactions on enterprise agents"},
+    {value: "500+", unit: "REST endpoints in one LMS backend"},
+    {value: "2,100+", unit: "automated tests on that backend"},
+    {value: "400+", unit: "tests on the calling platform"}
   ]
 };
 
 const skillCategories = [
   {
-    category: "Languages",
-    skills: ["Python", "JavaScript", "TypeScript", "SQL"]
+    category: "Voice & Telephony",
+    skills: ["SIP", "SIP Trunking", "Inbound & Outbound Calling", "Call Transfers", "DTMF", "Plivo", "LiveKit", "AssemblyAI"]
   },
   {
     category: "Generative AI & LLMs",
@@ -41,16 +47,14 @@ const skillCategories = [
       "OpenAI API",
       "AWS Bedrock",
       "AI Agents & Chatbots",
+      "Agentic Workflows",
+      "Multi-Agent Handoff",
       "Voice AI"
     ]
   },
   {
-    category: "Machine Learning",
-    skills: ["Scikit-learn", "TensorFlow", "Pandas", "NumPy", "Feature Engineering"]
-  },
-  {
     category: "Backend & APIs",
-    skills: ["FastAPI", "Node.js", "Express.js", "REST APIs", "WebSockets", "Microservices", "Razorpay", "Stripe"]
+    skills: ["Python", "FastAPI", "Node.js", "Express.js", "REST APIs", "WebSockets", "Microservices", "Razorpay", "Stripe"]
   },
   {
     category: "Cloud & MLOps",
@@ -61,8 +65,16 @@ const skillCategories = [
     skills: ["Langfuse", "OpenTelemetry", "LLM Tracing", "Token & Cost Monitoring", "Latency Monitoring"]
   },
   {
+    category: "Languages",
+    skills: ["Python", "JavaScript", "TypeScript", "SQL"]
+  },
+  {
     category: "Databases & Tools",
     skills: ["PostgreSQL", "MongoDB", "Redis", "SQLite", "Git", "GitHub", "Linux"]
+  },
+  {
+    category: "Machine Learning",
+    skills: ["Scikit-learn", "TensorFlow", "Pandas", "NumPy", "Feature Engineering"]
   }
 ];
 
@@ -71,7 +83,7 @@ const educationInfo = {
   subHeader: "Bachelor of Science in Data Science",
   duration: "Sept 2022 – March 2026",
   note:
-    "Coursework: Deep Learning, Machine Learning, Data Visualization, Managerial Economics. CGPA: 7.27/10"
+    "Coursework: Deep Learning, Machine Learning, Data Visualization, Managerial Economics. CGPA: 7.11/10"
 };
 
 const experience = [
@@ -81,12 +93,11 @@ const experience = [
     dateLoc: "Aug 2025 – Present · Remote",
     bullets: [
       "Build and deploy production-grade Generative AI and LLM-powered agents in Python for enterprise workflows, serving 1000+ concurrent interactions at low latency.",
-      "Design prompt engineering strategies and multi-provider LLM orchestration to optimize accuracy, tone and reliability across use cases.",
+      "Integrate real-time speech and conversational understanding (AssemblyAI, LiveKit, Plivo) into LLM workflows powering enterprise chatbots and telephony, including SIP trunking, inbound/outbound calling, call transfers with DTMF handling and SIP debugging.",
       "Develop retrieval-and-summarization (RAG-style) pipelines on AWS Bedrock for transcript intelligence and structured AI summaries.",
-      "Engineered an Insurance Claim Status AI Agent that retrieves insurer data and generates structured, LLM-driven summaries.",
-      "Architect scalable REST APIs and event-driven microservices with FastAPI, AWS Lambda, API Gateway, SQS and Redis.",
-      "Integrate real-time speech and conversational understanding (AssemblyAI, LiveKit, Plivo) into LLM workflows powering enterprise chatbots and telephony."
-    ]
+      "Architect REST APIs and event-driven microservices with FastAPI, AWS Lambda, API Gateway, SQS and Redis for fault-tolerant processing."
+    ],
+    tags: ["Python", "SIP", "LiveKit", "AWS Bedrock", "FastAPI"]
   },
   {
     role: "Generative AI Research Intern",
@@ -94,10 +105,44 @@ const experience = [
     dateLoc: "May 2025 – Jul 2025",
     bullets: [
       "Built PRAGATI-AI, a Generative AI model helping farmers improve crop yield through pollination monitoring.",
-      "Applied Generative AI and machine learning in Python (Scikit-learn, TensorFlow) for model development and evaluation.",
       "Owned data preprocessing, model development and research documentation across the project lifecycle."
-    ]
+    ],
+    tags: ["Scikit-learn", "TensorFlow"]
   }
+];
+
+const featuredProject = {
+  year: "2025",
+  status: "In production",
+  name: "AI calling platform: voice agents that hand off mid-call",
+  context: "SIP · Plivo · LiveKit",
+  description:
+    "A browser-based calling platform with real-time AI pipelines, built at Vsynergize AI. 90K+ lines of code and 400+ automated tests.",
+  case: [
+    {
+      label: "Problem",
+      text: "Teams needed inbound and outbound calls handled by agents that stay on topic and pass hard cases on cleanly."
+    },
+    {
+      label: "Built",
+      text: "Voice agents over SIP trunks, multi-agent handoff, call transfers with DTMF, a RAG copilot that coaches human agents, and AI-scored LinkedIn sourcing."
+    },
+    {
+      label: "Result",
+      text: "Any number of configurable campaigns. Every agent turn and post-call analysis traced in one Langfuse and OpenTelemetry session."
+    }
+  ]
+};
+
+// illustrative timings, shown as an example rather than a recording
+const callTrace = [
+  {t: "0.00s", tag: "SIP", text: "INVITE received, 200 OK, call answered", ms: "0 ms"},
+  {t: "0.12s", tag: "LiveKit", text: "audio bridged into the agent room", ms: "+120 ms"},
+  {t: "1.40s", tag: "STT", text: "\"Where is my refund?\"", ms: "+310 ms"},
+  {t: "1.90s", tag: "Handoff", text: "intake agent to billing agent", ms: "+90 ms"},
+  {t: "2.60s", tag: "RAG", text: "3 sources retrieved, top score 0.91", ms: "+112 ms"},
+  {t: "3.40s", tag: "TTS", text: "first audio back to the caller", ms: "+240 ms"},
+  {t: "9.80s", tag: "DTMF", text: "caller presses 0, transfer to a human agent", ms: "done"}
 ];
 
 const projects = [
@@ -106,11 +151,12 @@ const projects = [
     year: "2025",
     status: "Production",
     name: "Enterprise AI Agents",
+    when: "Production",
     tagline: "Multi-provider LLM orchestration for Vsynergize AI",
+    summary:
+      "Production Generative AI agents for enterprise workflows. Prompt engineering and multi-provider LLM orchestration tuned for accuracy, tone and reliability.",
     description:
       "Production-grade Generative AI agents in Python for enterprise workflows — prompt engineering and multi-provider LLM orchestration tuned for accuracy, tone and reliability.",
-    mockupHeadline: "Serving 1000+ concurrent interactions",
-    mockupSub: "without dropping latency.",
     tags: ["Python", "FastAPI", "AWS Bedrock"],
     link: null
   },
@@ -119,12 +165,12 @@ const projects = [
     year: "2025",
     status: "Production",
     name: "AI Calling Platform",
+    when: "Production",
     tagline: "Browser-based voice calling with real-time AI pipelines",
+    featured: true,
     description:
-      "Built core AI features for a browser-based calling platform — outbound and inbound voice agents (real-time STT → LLM → TTS) supporting any number of configurable campaigns, with multi-agent handoff that routes complex sub-tasks to specialized agents mid-call. Plus a live AI call copilot that coaches human agents with RAG-grounded, citation-backed suggestions, call transcription and sentiment analysis, and AI-scored LinkedIn lead sourcing. LLM observability through self-hosted Langfuse and OpenTelemetry traces each call's agent turns and post-call analysis in one session. 90K+ lines of code, 400+ automated tests.",
-    mockupHeadline: "Specialized agents hand off mid-call",
-    mockupSub: "Complex sub-tasks routed to the right agent, live.",
-    tags: ["LiveKit", "Plivo", "AWS Bedrock", "RAG", "Langfuse"],
+      "Built core AI features for a browser-based calling platform — outbound and inbound voice agents over SIP trunks (real-time STT → LLM → TTS), with call transfers and DTMF handling, supporting any number of configurable campaigns, with multi-agent handoff that routes complex sub-tasks to specialized agents mid-call. Plus a live AI call copilot that coaches human agents with RAG-grounded, citation-backed suggestions, call transcription and sentiment analysis, and AI-scored LinkedIn lead sourcing. LLM observability through self-hosted Langfuse and OpenTelemetry traces each call's agent turns and post-call analysis in one session. 90K+ lines of code, 400+ automated tests.",
+    tags: ["SIP", "LiveKit", "Plivo", "AWS Bedrock", "RAG", "Langfuse"],
     link: null
   },
   {
@@ -132,12 +178,13 @@ const projects = [
     year: "2025",
     status: "Production",
     name: "Multi-Role EdTech LMS Platform",
+    when: "Production",
     tagline: "Backend lead on a production learning management system",
+    summary:
+      "Backend lead for Admins, Faculty, Students and Parents. 500+ REST endpoints, Razorpay and Stripe billing with verified webhooks, 2,100+ automated tests, serverless on AWS Lambda.",
     description:
       "Led backend development of a multi-role learning platform serving Admins, Faculty, Students and Parents — 500+ REST endpoints across 90K+ lines of async Python, with dual-gateway subscription billing (Razorpay and Stripe, webhook-verified) and 2,100+ automated tests, deployed serverless on AWS Lambda.",
-    mockupHeadline: "500+ endpoints, 5 user roles",
-    mockupSub: "Razorpay + Stripe billing, webhook-verified.",
-    tags: ["FastAPI", "PostgreSQL", "Razorpay/Stripe"],
+    tags: ["FastAPI", "PostgreSQL", "AWS Lambda"],
     link: null
   },
   {
@@ -145,11 +192,12 @@ const projects = [
     year: "2025",
     status: "Production",
     name: "Insurance Claim Status Agent",
+    when: "Production",
     tagline: "Structured LLM summaries via AWS Bedrock",
+    summary:
+      "Retrieves insurer data and writes structured LLM summaries to automate customer interactions.",
     description:
       "An agent that retrieves insurer data and generates structured, LLM-driven summaries to automate customer interactions.",
-    mockupHeadline: "Claim status, summarized",
-    mockupSub: "RAG-style retrieval over insurer data.",
     tags: ["AWS Bedrock", "RAG", "Lambda"],
     link: null
   },
@@ -158,11 +206,11 @@ const projects = [
     year: "2025",
     status: "Research — Annam AI, IIT Ropar",
     name: "PRAGATI-AI",
+    when: "Research",
     tagline: "Generative AI for agricultural pollination monitoring",
+    summary: "Generative AI and ML for pollination monitoring, with a live demo.",
     description:
       "Applied Generative AI and ML (Scikit-learn, TensorFlow) to help farmers improve crop yield through pollination monitoring.",
-    mockupHeadline: "Helping farmers with PRAGATI-AI",
-    mockupSub: "Pollination monitoring via Generative AI.",
     tags: ["Python", "Scikit-learn", "TensorFlow"],
     link: "https://pragati-ai.streamlit.app/"
   },
@@ -171,11 +219,12 @@ const projects = [
     year: "2026",
     status: "Solo project — pre-launch beta",
     name: "MiloJulo",
+    when: "Solo, beta",
     tagline: "Intent-first social discovery app for Pune",
+    summary:
+      "Intent-first social discovery app for Pune. Every table is default-deny RLS, with 28 automated policy tests in CI before each migration.",
     description:
       "Solo-built end-to-end: a React Native mobile app on a Supabase backend (Postgres, RLS, Realtime) with Cloudflare R2 media storage. Security-first by design — every table default-deny RLS, 28 automated policy tests in CI before every migration. 11K+ lines of TypeScript across 10 feature areas, 17 migrations, 2,800+ lines of SQL.",
-    mockupHeadline: "Every table default-deny RLS",
-    mockupSub: "28 automated policy tests run in CI.",
     tags: ["React Native", "Supabase", "PostgreSQL RLS"],
     link: null
   },
@@ -184,11 +233,12 @@ const projects = [
     year: "2026",
     status: "Solo project — released",
     name: "Expense Tracker",
+    when: "Solo, released",
     tagline: "Turns bank & UPI SMS into a spending ledger, fully on-device",
+    summary:
+      "An Android app that turns bank and UPI SMS into a spending ledger, fully on-device. Release builds strip every permission except READ_SMS, network included. 200+ automated tests.",
     description:
       "An Android app that reads bank and UPI SMS and turns them into categorized Transactions, with monthly trends, Merchant and Category breakdowns and CSV/JSON export. No server, no account: data lives in on-device SQLite, and release builds strip every permission except READ_SMS, including network access. A native Kotlin SMS module under an Expo app, pure-TypeScript domain logic with 200+ automated tests, and APKs built and published by GitHub Actions on every tag.",
-    mockupHeadline: "Zero network permission in release builds",
-    mockupSub: "Your bank SMS never leaves the phone.",
     tags: ["React Native", "Kotlin", "SQLite"],
     link: "https://github.com/sadiq1402/expense-tracker",
     linkLabel: "View on GitHub"
@@ -198,7 +248,7 @@ const projects = [
 const contactInfo = {
   heading: "Let's build something.",
   subtitle:
-    "Open for full-time roles, contract work and AI/ML advisory. The fastest way to reach me is email — I answer all of them.",
+    "Open to full-time roles, contract work and AI/ML advisory. Email is fastest and every message gets an answer.",
   email: "eth.sadiq@gmail.com",
   phone: "+91 85538 09556"
 };
@@ -212,6 +262,8 @@ export {
   skillCategories,
   educationInfo,
   experience,
+  featuredProject,
+  callTrace,
   projects,
   contactInfo,
   isHireable

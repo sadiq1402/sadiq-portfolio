@@ -1,51 +1,36 @@
 .contact {
-  display: grid;
-  justify-items: start;
-}
-
-.contact__heading {
-  font-size: var(--text-display);
-  max-width: 14ch;
-}
-
-.contact__subtitle {
-  margin-top: var(--space-lg);
-  color: var(--color-muted);
-}
-
-.contact__email {
-  margin-top: var(--space-2xl);
-  font-size: min(var(--text-display-s), 7.5vw);
-  line-height: 1.1;
-  white-space: nowrap;
-  letter-spacing: -0.04em;
-  color: var(--color-accent);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-decoration-color: var(--color-rule-2);
-  text-underline-offset: 0.18em;
-  border-radius: var(--radius-pill);
-  transition: text-decoration-color var(--dur-short) var(--ease-out);
-
-  &:hover {
-    text-decoration-color: currentColor;
+  h2 {
+    max-width: 14ch;
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    line-height: 1.03;
+    letter-spacing: -0.03em;
   }
 
-  &:focus-visible {
-    outline: 2px solid var(--color-focus);
-    outline-offset: 4px;
+  &__subtitle {
+    max-width: 46ch;
+    margin-top: 18px;
+    color: var(--muted);
   }
-}
 
-.contact__links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-sm);
-  margin-top: var(--space-2xl);
-}
+  &__email {
+    display: inline-block;
+    margin-top: 26px;
+    padding-bottom: 4px;
+    background: linear-gradient(var(--accent), var(--accent)) 0 100% / 100% 2px no-repeat;
+    font: 500 clamp(1.1rem, 2.2vw, 1.5rem) / 1.2 var(--font-mono);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: background-size 0.3s var(--ease);
 
-@media (prefers-reduced-motion: reduce) {
-  .contact__email {
-    transition: none;
+    &:hover {
+      background-size: 0 2px;
+    }
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 26px;
   }
 }
