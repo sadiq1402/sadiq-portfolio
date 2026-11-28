@@ -41,8 +41,14 @@ const skillCategories = [
       "OpenAI API",
       "AWS Bedrock",
       "AI Agents & Chatbots",
+      "Agentic Workflows",
+      "Multi-Agent Handoff",
       "Voice AI"
     ]
+  },
+  {
+    category: "Voice & Telephony",
+    skills: ["SIP", "SIP Trunking", "Inbound & Outbound Calling", "Call Transfers", "DTMF", "Plivo", "LiveKit"]
   },
   {
     category: "Machine Learning",
@@ -71,7 +77,7 @@ const educationInfo = {
   subHeader: "Bachelor of Science in Data Science",
   duration: "Sept 2022 – March 2026",
   note:
-    "Coursework: Deep Learning, Machine Learning, Data Visualization, Managerial Economics. CGPA: 7.27/10"
+    "Coursework: Deep Learning, Machine Learning, Data Visualization, Managerial Economics. CGPA: 7.11/10"
 };
 
 const experience = [
@@ -85,7 +91,7 @@ const experience = [
       "Develop retrieval-and-summarization (RAG-style) pipelines on AWS Bedrock for transcript intelligence and structured AI summaries.",
       "Engineered an Insurance Claim Status AI Agent that retrieves insurer data and generates structured, LLM-driven summaries.",
       "Architect scalable REST APIs and event-driven microservices with FastAPI, AWS Lambda, API Gateway, SQS and Redis.",
-      "Integrate real-time speech and conversational understanding (AssemblyAI, LiveKit, Plivo) into LLM workflows powering enterprise chatbots and telephony."
+      "Integrate real-time speech and conversational understanding (AssemblyAI, LiveKit, Plivo) into LLM workflows powering enterprise chatbots and telephony, including SIP trunking, inbound/outbound calling, call transfers with DTMF handling and SIP debugging."
     ]
   },
   {
@@ -121,10 +127,10 @@ const projects = [
     name: "AI Calling Platform",
     tagline: "Browser-based voice calling with real-time AI pipelines",
     description:
-      "Built core AI features for a browser-based calling platform — outbound and inbound voice agents (real-time STT → LLM → TTS) supporting any number of configurable campaigns, with multi-agent handoff that routes complex sub-tasks to specialized agents mid-call. Plus a live AI call copilot that coaches human agents with RAG-grounded, citation-backed suggestions, call transcription and sentiment analysis, and AI-scored LinkedIn lead sourcing. LLM observability through self-hosted Langfuse and OpenTelemetry traces each call's agent turns and post-call analysis in one session. 90K+ lines of code, 400+ automated tests.",
+      "Built core AI features for a browser-based calling platform — outbound and inbound voice agents over SIP trunks (real-time STT → LLM → TTS), with call transfers and DTMF handling, supporting any number of configurable campaigns, with multi-agent handoff that routes complex sub-tasks to specialized agents mid-call. Plus a live AI call copilot that coaches human agents with RAG-grounded, citation-backed suggestions, call transcription and sentiment analysis, and AI-scored LinkedIn lead sourcing. LLM observability through self-hosted Langfuse and OpenTelemetry traces each call's agent turns and post-call analysis in one session. 90K+ lines of code, 400+ automated tests.",
     mockupHeadline: "Specialized agents hand off mid-call",
     mockupSub: "Complex sub-tasks routed to the right agent, live.",
-    tags: ["LiveKit", "Plivo", "AWS Bedrock", "RAG", "Langfuse"],
+    tags: ["SIP", "LiveKit", "Plivo", "AWS Bedrock", "RAG", "Langfuse"],
     link: null
   },
   {
