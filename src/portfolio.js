@@ -35,7 +35,21 @@ const about = {
 const skillCategories = [
   {
     category: "Voice & Telephony",
-    skills: ["SIP", "SIP Trunking", "Inbound & Outbound Calling", "Call Transfers", "DTMF", "Plivo", "LiveKit", "AssemblyAI"]
+    skills: [
+      "SIP",
+      "SIP Trunking",
+      "Inbound & Outbound Calling",
+      "Call Transfers",
+      "DTMF",
+      "Plivo",
+      "LiveKit",
+      "Ultravox",
+      "AssemblyAI",
+      "Deepgram",
+      "ElevenLabs",
+      "Sarvam AI",
+      "Twilio"
+    ]
   },
   {
     category: "Generative AI & LLMs",
@@ -49,20 +63,26 @@ const skillCategories = [
       "AI Agents & Chatbots",
       "Agentic Workflows",
       "Multi-Agent Handoff",
+      "Model Context Protocol (MCP)",
+      "Strands Agents SDK",
       "Voice AI"
     ]
   },
   {
     category: "Backend & APIs",
-    skills: ["Python", "FastAPI", "Node.js", "Express.js", "REST APIs", "WebSockets", "Microservices", "Razorpay", "Stripe"]
+    skills: ["Python", "FastAPI", "Node.js", "Express.js", "REST APIs", "WebSockets", "Microservices", "Razorpay", "Stripe", "Zoho CRM"]
+  },
+  {
+    category: "Auth & Identity",
+    skills: ["AWS Cognito", "JWT", "OAuth", "Role-Based Access Control"]
   },
   {
     category: "Cloud & MLOps",
-    skills: ["AWS Lambda", "API Gateway", "SQS", "S3", "ECS", "Docker", "CI/CD"]
+    skills: ["AWS Lambda", "API Gateway", "SQS", "S3", "ECS", "CodeBuild", "CodeDeploy", "CodePipeline", "Docker", "CI/CD"]
   },
   {
     category: "Observability",
-    skills: ["Langfuse", "OpenTelemetry", "LLM Tracing", "Token & Cost Monitoring", "Latency Monitoring"]
+    skills: ["Langfuse", "OpenTelemetry", "Sentry", "LLM Tracing", "Token & Cost Monitoring", "Latency Monitoring"]
   },
   {
     category: "Languages",
@@ -70,7 +90,7 @@ const skillCategories = [
   },
   {
     category: "Databases & Tools",
-    skills: ["PostgreSQL", "MongoDB", "Redis", "SQLite", "Git", "GitHub", "Linux"]
+    skills: ["PostgreSQL", "MongoDB", "Redis", "SQLite", "Qdrant", "Git", "GitHub", "Linux"]
   },
   {
     category: "Machine Learning",
