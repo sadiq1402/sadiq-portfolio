@@ -32,6 +32,13 @@ const about = {
   ]
 };
 
+// local date, so the download name changes each day without a rebuild
+const resumeFileName = () => {
+  const d = new Date();
+  const pad = n => String(n).padStart(2, "0");
+  return `md_sadiq_hasan_ansari_resume_${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}.pdf`;
+};
+
 const skillCategories = [
   {
     category: "Voice & Telephony",
@@ -58,6 +65,7 @@ const skillCategories = [
       "Prompt Engineering",
       "RAG",
       "Multi-Provider Orchestration",
+      "LangChain",
       "OpenAI API",
       "AWS Bedrock",
       "AI Agents & Chatbots",
@@ -70,7 +78,7 @@ const skillCategories = [
   },
   {
     category: "Backend & APIs",
-    skills: ["Python", "FastAPI", "Node.js", "Express.js", "REST APIs", "WebSockets", "Microservices", "Razorpay", "Stripe", "Zoho CRM"]
+    skills: ["Python", "FastAPI", "Node.js", "Express.js", "REST APIs", "WebSockets", "Microservices", "SQLAlchemy", "Alembic", "Razorpay", "Stripe", "Zoho CRM"]
   },
   {
     category: "Auth & Identity",
@@ -83,6 +91,10 @@ const skillCategories = [
   {
     category: "Observability",
     skills: ["Langfuse", "OpenTelemetry", "Sentry", "LLM Tracing", "Token & Cost Monitoring", "Latency Monitoring"]
+  },
+  {
+    category: "LLM Evaluation",
+    skills: ["Golden Datasets", "Error Analysis", "Offline & Online Evals"]
   },
   {
     category: "Languages",
@@ -277,6 +289,7 @@ const isHireable = true;
 
 export {
   greeting,
+  resumeFileName,
   socialMediaLinks,
   about,
   skillCategories,

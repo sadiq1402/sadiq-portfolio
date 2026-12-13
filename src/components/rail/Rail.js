@@ -1,7 +1,7 @@
 import React, {useContext} from "react";
 import StyleContext from "../../contexts/StyleContext";
 import {useScrollSpy} from "../../hooks/useScrollSpy";
-import {greeting, socialMediaLinks} from "../../portfolio";
+import {greeting, resumeFileName, socialMediaLinks} from "../../portfolio";
 import avatar from "../../assets/images/sadiq-avatar.jpg";
 import "./Rail.scss";
 
@@ -48,7 +48,7 @@ const Rail = () => {
         <a href={socialMediaLinks.linkedin} target="_blank" rel="noopener noreferrer">
           LinkedIn
         </a>
-        <a href={greeting.resumeLink} download="Sadiq-Hasan-Resume.pdf">
+        <a href={greeting.resumeLink} download="md_sadiq_hasan_ansari_resume.pdf" onClick={e => (e.currentTarget.download = resumeFileName())}>
           Résumé
         </a>
         <button type="button" onClick={changeTheme} aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}>

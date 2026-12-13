@@ -1,5 +1,5 @@
 import React from "react";
-import {contactInfo, socialMediaLinks, greeting} from "../../portfolio";
+import {contactInfo, socialMediaLinks, greeting, resumeFileName} from "../../portfolio";
 import "./ContactSection.scss";
 
 const ContactSection = () => (
@@ -11,7 +11,12 @@ const ContactSection = () => (
       {contactInfo.email}
     </a>
     <div className="contact__links">
-      <a className="btn btn--solid" href={greeting.resumeLink} download="Sadiq-Hasan-Resume.pdf">
+      <a
+        className="btn btn--solid"
+        href={greeting.resumeLink}
+        download="md_sadiq_hasan_ansari_resume.pdf"
+        onClick={e => (e.currentTarget.download = resumeFileName())}
+      >
         Résumé PDF
       </a>
       <a className="btn" href={socialMediaLinks.linkedin} target="_blank" rel="noopener noreferrer">
