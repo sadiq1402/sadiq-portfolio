@@ -217,7 +217,7 @@ const projects = [
       "Backend lead for Admins, Faculty, Students and Parents. 500+ REST endpoints, Razorpay and Stripe billing with verified webhooks, 2,100+ automated tests, serverless on AWS Lambda.",
     description:
       "Led backend development of a multi-role learning platform serving Admins, Faculty, Students and Parents — 500+ REST endpoints across 90K+ lines of async Python, with dual-gateway subscription billing (Razorpay and Stripe, webhook-verified) and 2,100+ automated tests, deployed serverless on AWS Lambda.",
-    tags: ["FastAPI", "PostgreSQL", "AWS Lambda"],
+    tags: ["FastAPI", "PostgreSQL", "AWS Lambda", "LangChain"],
     link: null
   },
   {
