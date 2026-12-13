@@ -70,6 +70,7 @@ const skillCategories = [
       "AWS Bedrock",
       "AI Agents & Chatbots",
       "Agentic Workflows",
+      "Workflow Automation",
       "Multi-Agent Handoff",
       "Model Context Protocol (MCP)",
       "Strands Agents SDK",
@@ -102,7 +103,7 @@ const skillCategories = [
   },
   {
     category: "Databases & Tools",
-    skills: ["PostgreSQL", "MongoDB", "Redis", "SQLite", "Qdrant", "Git", "GitHub", "Linux"]
+    skills: ["PostgreSQL", "MongoDB", "Redis", "SQLite", "Vector Databases", "Qdrant", "Git", "GitHub", "Linux"]
   },
   {
     category: "Machine Learning",
