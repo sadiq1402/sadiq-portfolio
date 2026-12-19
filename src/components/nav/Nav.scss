@@ -59,8 +59,9 @@
   border-radius: 50%;
   background: var(--fill);
   color: var(--on-fill);
-  font: 700 17px / 1 var(--font-sans);
-  letter-spacing: -0.04em;
+  font: 900 22px / 1 var(--font-display);
+  font-variation-settings: "ROND" 100;
+  letter-spacing: 0;
   text-decoration: none;
   transition: transform 0.6s var(--ease);
 
@@ -192,7 +193,7 @@
   .nav__logo {
     width: 46px;
     height: 46px;
-    font-size: 15px;
+    font-size: 19px;
   }
 
   .nav__burger {

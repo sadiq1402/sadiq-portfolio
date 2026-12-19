@@ -79,13 +79,14 @@
   background: var(--fill);
   color: var(--on-fill);
   box-shadow: 0 0 0 5px var(--bg);
-  font: 400 30px / 1 var(--font-sans);
-  letter-spacing: -0.03em;
+  font: 900 32px / 1 var(--font-display);
+  font-variation-settings: "ROND" 100;
+  letter-spacing: 0;
   transition: transform 0.6s var(--spring);
 }
 
 .pj__no--sm {
-  font-size: 22px;
+  font-size: 26px;
 }
 
 .pj__card:hover .pj__no,

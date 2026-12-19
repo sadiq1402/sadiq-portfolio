@@ -50,8 +50,9 @@
   position: absolute;
   top: -6px;
   right: 0;
-  font: 200 64px / 0.9 var(--font-sans);
-  letter-spacing: -0.06em;
+  font: 800 64px / 0.9 var(--font-display);
+  font-variation-settings: "ROND" 100;
+  letter-spacing: 0;
   color: var(--rule);
 }
 
@@ -63,7 +64,8 @@
   border-radius: 16px;
   background: var(--fill);
   color: var(--on-fill);
-  font: 700 20px / 1 var(--font-sans);
+  font: 900 26px / 1 var(--font-display);
+  font-variation-settings: "ROND" 100;
 }
 
 .xc__meta {

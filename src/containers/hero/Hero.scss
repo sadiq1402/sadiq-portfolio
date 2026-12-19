@@ -68,16 +68,19 @@
 
   b {
     position: relative;
-    font-weight: 700;
+    font-family: var(--font-display);
+    font-variation-settings: "ROND" 100;
+    font-weight: 900;
+    letter-spacing: 0;
     isolation: isolate;
 
     &::after {
       content: "";
       position: absolute;
-      left: -5px;
-      right: -5px;
-      bottom: 0.05em;
-      height: 0.34em;
+      left: -3px;
+      right: -3px;
+      bottom: -0.02em;
+      height: 0.1em;
       background: var(--accent);
       z-index: -1;
       transform-origin: left;
@@ -215,8 +218,9 @@
 
   strong {
     display: block;
-    font: 300 46px / 1 var(--font-sans);
-    letter-spacing: -0.04em;
+    font: 900 46px / 1 var(--font-display);
+    font-variation-settings: "ROND" 100;
+    letter-spacing: 0;
   }
 
   span {

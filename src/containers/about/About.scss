@@ -76,8 +76,9 @@
 }
 
 .stat__value {
-  font: 300 clamp(44px, 4.4vw, 62px) / 1 var(--font-sans);
-  letter-spacing: -0.05em;
+  font: 900 clamp(40px, 3.8vw, 56px) / 1 var(--font-display);
+  font-variation-settings: "ROND" 100;
+  letter-spacing: 0;
   font-variant-numeric: tabular-nums;
 }
 

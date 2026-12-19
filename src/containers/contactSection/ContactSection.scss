@@ -4,8 +4,9 @@
 
 .contact__big {
   margin: 30px 0 0;
-  font: 800 clamp(48px, 12.4vw, 178px) / 0.9 var(--font-sans);
-  letter-spacing: -0.06em;
+  font: 900 clamp(40px, 9vw, 128px) / 0.95 var(--font-display);
+  font-variation-settings: "ROND" 100;
+  letter-spacing: 0;
   text-transform: uppercase;
   text-wrap: unset;
 }
@@ -133,6 +134,25 @@
 @media (max-width: 900px) {
   .contact__foot {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  /* narrow screens: bigger dot headline, "Hire me" circle drops below it */
+  .contact__big {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: min(13vw, 64px);
+  }
+
+  .contact__r1 {
+    display: contents;
+  }
+
+  .contact__hire {
+    order: 3;
+    margin-top: 22px;
   }
 }
 
