@@ -1,5 +1,5 @@
 import React from "react";
-import {greeting} from "../../portfolio";
+import {greeting, socialMediaLinks} from "../../portfolio";
 import "./FooterNew.scss";
 
 const FooterNew = () => (
@@ -7,7 +7,7 @@ const FooterNew = () => (
     <span>
       © {new Date().getFullYear()} {greeting.username} · {greeting.location}
     </span>
-    <span>sadiq-ai.dev</span>
+    <span>{socialMediaLinks.website.replace("https://", "")}</span>
   </footer>
 );
 

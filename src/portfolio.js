@@ -2,27 +2,32 @@ const greeting = {
   username: "Sadiq Hasan",
   logoInitials: "SH",
   location: "Pune, India",
-  role: "AI Engineer",
-  pitch: "I build voice and RAG agents that hold up in production.",
+  role: "AI & Agentic Engineer",
+  pitch: "I build backends, integrations and agents that hold up in production.",
   status: "Open to full-time roles and contract work",
-  title: "AI Engineer building voice and RAG agents that hold up in production.",
+  title: "AI & Agentic Engineer building backends, integrations and agents that hold up in production.",
+  headline: ["AI & Agentic Engineer", "building backends and", "agents that hold up in", "production."],
+  intro:
+    "I'm a software engineer at Vsynergize AI in Pune, building backend services, REST APIs and third-party integrations in Python, plus the voice and RAG agents on top of them.",
   resumeLink: "/resume.pdf"
 };
 
 const socialMediaLinks = {
   github: "https://github.com/sadiq1402",
   linkedin: "https://www.linkedin.com/in/sadiq-hasan-in",
+  website: "https://sadiq-ai.me",
   gmail: "eth.sadiq@gmail.com",
   phone: "+91 85538 09556"
 };
 
 const about = {
   lead:
-    "I'm an AI engineer at Vsynergize AI in Pune. I build voice agents over SIP, retrieval pipelines and the AWS backends that keep them running.",
-  highlight: "voice agents over SIP",
+    "I'm a software engineer in Pune building backend services, REST APIs and third-party integrations in Python, with TypeScript project experience.",
+  highlight: "backend services, REST APIs and third-party integrations",
   paragraphs: [
-    "Day to day that means SIP trunking, inbound and outbound calling, call transfers and DTMF on top of Plivo and LiveKit, with RAG-grounded answers and Langfuse tracing on every agent turn.",
-    "Before this I was a Generative AI research intern at Annam AI, IIT Ropar. I did my BSc in Data Science at IIT Madras."
+    "I've integrated Razorpay, Stripe, Plivo and LiveKit, backed by automated testing. I'm most interested in reliable data infrastructure that runs unattended.",
+    "At Vsynergize AI that includes voice agents: SIP trunking, inbound and outbound calling, call transfers and DTMF on top of Plivo and LiveKit, with RAG-grounded answers and Langfuse tracing on every agent turn.",
+    "Before this I was a backend developer at the SKY Foundation and a Generative AI research intern at Annam AI, IIT Ropar. I did my BSc in Data Science at IIT Madras."
   ],
   proof: [
     {value: "1000+", unit: "concurrent interactions on enterprise agents"},
@@ -64,10 +69,11 @@ const skillCategories = [
       "LLM Integration",
       "Prompt Engineering",
       "RAG",
-      "Multi-Provider Orchestration",
+      "Multi-Provider LLM Orchestration",
       "LangChain",
       "OpenAI API",
       "AWS Bedrock",
+      "Conversational AI",
       "AI Agents & Chatbots",
       "Agentic Workflows",
       "Workflow Automation",
@@ -87,7 +93,7 @@ const skillCategories = [
   },
   {
     category: "Cloud & MLOps",
-    skills: ["AWS Lambda", "API Gateway", "SQS", "S3", "ECS", "CodeBuild", "CodeDeploy", "CodePipeline", "Docker", "CI/CD"]
+    skills: ["AWS Lambda", "API Gateway", "SQS", "S3", "ECS", "CodeBuild", "CodeDeploy", "CodePipeline", "Serverless Architecture", "Docker", "CI/CD", "Model Deployment"]
   },
   {
     category: "Observability",
@@ -107,7 +113,7 @@ const skillCategories = [
   },
   {
     category: "Machine Learning",
-    skills: ["Scikit-learn", "TensorFlow", "Pandas", "NumPy", "Feature Engineering"]
+    skills: ["Scikit-learn", "TensorFlow", "Pandas", "NumPy", "Feature Engineering", "Supervised & Unsupervised Learning"]
   }
 ];
 
@@ -125,22 +131,37 @@ const experience = [
     company: "Vsynergize AI",
     dateLoc: "Aug 2025 – Present · Remote",
     bullets: [
-      "Build and deploy production-grade Generative AI and LLM-powered agents in Python for enterprise workflows, serving 1000+ concurrent interactions at low latency.",
-      "Integrate real-time speech and conversational understanding (AssemblyAI, LiveKit, Plivo) into LLM workflows powering enterprise chatbots and telephony, including SIP trunking, inbound/outbound calling, call transfers with DTMF handling and SIP debugging.",
-      "Develop retrieval-and-summarization (RAG-style) pipelines on AWS Bedrock for transcript intelligence and structured AI summaries.",
-      "Architect REST APIs and event-driven microservices with FastAPI, AWS Lambda, API Gateway, SQS and Redis for fault-tolerant processing."
+      "Lead backend development of a multi-role EdTech LMS platform (FastAPI, PostgreSQL, AWS Lambda): 500+ REST endpoints, 90K+ lines of Python, 5 user roles, 2,100+ automated tests.",
+      "Integrated Razorpay and Stripe subscription billing into the LMS platform.",
+      "Architect REST APIs and event-driven microservices with FastAPI, AWS Lambda, API Gateway, SQS and Redis for fault-tolerant, real-time processing.",
+      "Built core AI and the SIP layer of a calling platform integrating Plivo and LiveKit: SIP trunking, inbound/outbound agents, DTMF transfers, multi-agent handoff; 400+ tests.",
+      "Engineered an Insurance Claim Status AI Agent that retrieves insurer data and generates structured summaries to automate customer interactions.",
+      "Build and deploy LLM-powered agents in Python for enterprise workflows, serving 1000+ concurrent interactions at low latency.",
+      "Develop retrieval-and-summarization pipelines on AWS Bedrock for transcript intelligence and structured summaries."
     ],
-    tags: ["Python", "SIP", "LiveKit", "AWS Bedrock", "FastAPI"]
+    tags: ["Python", "FastAPI", "PostgreSQL", "AWS Lambda", "SIP", "LiveKit", "AWS Bedrock"]
   },
   {
     role: "Generative AI Research Intern",
     company: "Annam AI, IIT Ropar",
-    dateLoc: "May 2025 – Jul 2025",
+    dateLoc: "May 2025 – July 2025",
     bullets: [
-      "Built PRAGATI-AI, a Generative AI model helping farmers improve crop yield through pollination monitoring.",
-      "Owned data preprocessing, model development and research documentation across the project lifecycle."
+      "Built PRAGATI-AI, helping farmers improve crop yield through pollination monitoring, in Python (Scikit-learn, TensorFlow).",
+      "Owned data preprocessing, model development, evaluation and research documentation."
     ],
-    tags: ["Scikit-learn", "TensorFlow"]
+    tags: ["Python", "Scikit-learn", "TensorFlow"]
+  },
+  {
+    role: "Backend Developer",
+    company: "Scientific Knowledge For Youth Foundation (SKY)",
+    dateLoc: "Nov 2024 – May 2025 · Remote",
+    bullets: [
+      "Developed and maintained the production backend infrastructure on AWS, ensuring reliable deployment, scalability and low-latency performance for core application services.",
+      "Designed and built a Retrieval-Augmented Generation (RAG) customer-facing chatbot to automate user inquiries, with document ingestion, semantic retrieval and LLM-powered, context-grounded responses.",
+      "Engineered and maintained RESTful APIs powering platform features and internal workflows, with structured validation and error handling.",
+      "Contributed to end-to-end data migration, writing scripts and validation checks to safely transfer and normalize legacy datasets into production databases."
+    ],
+    tags: ["AWS", "RAG", "REST APIs", "Data migration"]
   }
 ];
 
@@ -148,6 +169,7 @@ const featuredProject = {
   year: "2025",
   status: "In production",
   name: "AI calling platform: voice agents that hand off mid-call",
+  highlight: "hand off",
   context: "SIP · Plivo · LiveKit",
   description:
     "A browser-based calling platform with real-time AI pipelines, built at Vsynergize AI. 90K+ lines of code and 400+ automated tests.",
@@ -286,6 +308,12 @@ const contactInfo = {
   phone: "+91 85538 09556"
 };
 
+// decorative scrolling bands under the hero
+const marquee = {
+  top: ["Backend services", "REST APIs", "Integrations", "Voice agents", "RAG pipelines", "SIP & telephony", "AWS serverless"],
+  bottom: ["Python", "FastAPI", "LiveKit", "Plivo", "AWS Bedrock", "Langfuse", "PostgreSQL", "Qdrant"]
+};
+
 const isHireable = true;
 
 export {
@@ -300,5 +328,6 @@ export {
   callTrace,
   projects,
   contactInfo,
+  marquee,
   isHireable
 };

@@ -1,67 +1,93 @@
 import React from "react";
-import {featuredProject, projects} from "../../portfolio";
-import CallTrace from "./CallTrace";
+import {projects, socialMediaLinks} from "../../portfolio";
+import {Arrow} from "../../components/icons/Icons";
+import {covers} from "./ProjectCovers";
 import "./Work.scss";
 
+const Card = ({project, index}) => {
+  const cover = covers[project.idx];
+  const body = (
+    <>
+      <div className="pj__cvw">
+        <div className="pj__cv" style={{background: cover ? cover.bg : "var(--chip)"}}>
+          {cover && cover.art}
+        </div>
+        <b className="pj__no">{project.idx}</b>
+      </div>
+      <h3>
+        {project.name}
+        {project.link && (
+          <>
+            {" "}
+            <span className="pj__out" aria-hidden="true">
+              ↗
+            </span>
+            <span className="visually-hidden"> (opens in a new tab)</span>
+          </>
+        )}
+      </h3>
+      <p>{project.tagline}</p>
+      <ul className="tags">
+        {project.tags.map(tag => (
+          <li key={tag}>{tag}</li>
+        ))}
+      </ul>
+      <span className="pj__status">{project.status}</span>
+    </>
+  );
+
+  return (
+    <li className="pj__item rv" style={{"--rd": `${(index % 4) * 0.08}s`}}>
+      {project.link ? (
+        <a className="pj__card" href={project.link} target="_blank" rel="noopener noreferrer">
+          {body}
+        </a>
+      ) : (
+        <div className="pj__card">{body}</div>
+      )}
+    </li>
+  );
+};
+
 const Work = () => (
-  <section id="work" aria-labelledby="work-title">
-    <h2 className="label" id="work-title">
-      Work
-    </h2>
-
-    <article className="flag">
-      <div className="flag__head">
-        <p className="flag__meta">
-          <span className="flag__live">
-            <span className="dot" aria-hidden="true" />
-            {featuredProject.status}
-          </span>
-          <span>{featuredProject.year}</span>
-          <span>{featuredProject.context}</span>
-        </p>
-        <h3>{featuredProject.name}</h3>
-        <p className="flag__lead">{featuredProject.description}</p>
+  <section className="work wrap" id="work" aria-labelledby="work-title">
+    <div className="sec-head">
+      <div>
+        <span className="eyebrow rv">Selected work</span>
+        <h2 className="sec-title rv" id="work-title">
+          Latest <b>Projects</b>
+        </h2>
       </div>
-      <div className="flag__case">
-        {featuredProject.case.map(c => (
-          <div key={c.label}>
-            <h4>{c.label}</h4>
-            <p>{c.text}</p>
-          </div>
-        ))}
-      </div>
-      <CallTrace />
-    </article>
-
-    <div className="rows">
-      {projects
-        .filter(p => !p.featured)
-        .map(p => (
-          <article className="row" key={p.name}>
-            <div className="row__when">
-              {p.year} · {p.when}
-            </div>
-            <div>
-              {p.link ? (
-                <a className="row__link" href={p.link} target="_blank" rel="noopener noreferrer">
-                  <h3>
-                    <span className="underline">{p.name}</span> <span className="row__arrow">↗</span>
-                    <span className="visually-hidden"> (opens in a new tab)</span>
-                  </h3>
-                </a>
-              ) : (
-                <h3>{p.name}</h3>
-              )}
-              <p className="row__text">{p.summary}</p>
-              <ul className="tags">
-                {p.tags.map(tag => (
-                  <li key={tag}>{tag}</li>
-                ))}
-              </ul>
-            </div>
-          </article>
-        ))}
+      <a className="btn btn--soft rv" href={socialMediaLinks.github} target="_blank" rel="noopener noreferrer">
+        All on GitHub
+        <i aria-hidden="true">
+          <Arrow />
+        </i>
+        <span className="visually-hidden"> (opens in a new tab)</span>
+      </a>
     </div>
+
+    <ul className="pj">
+      {projects.map((p, i) => (
+        <Card key={p.name} project={p} index={i} />
+      ))}
+      <li className="pj__item pj__item--cta rv" style={{"--rd": `${(projects.length % 4) * 0.08}s`}}>
+        <a className="pj__card" href={socialMediaLinks.github} target="_blank" rel="noopener noreferrer">
+          <div className="pj__cvw">
+            <div className="pj__cv">
+              <svg className="pj__big-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M3.5 12.5l9-9M5 3.5h7.5V11" />
+              </svg>
+            </div>
+            <b className="pj__no pj__no--sm">GH</b>
+          </div>
+          <h3>More on GitHub</h3>
+          <p>Code for the solo projects and everything else I ship in the open.</p>
+          <span className="pj__status">github.com/sadiq1402</span>
+          <span className="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </li>
+    </ul>
   </section>
 );
 

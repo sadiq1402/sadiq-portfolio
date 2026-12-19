@@ -3,8 +3,9 @@
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
-  padding-block: 28px 40px;
-  border-top: 1px solid var(--rule);
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 24px max(var(--pad), env(safe-area-inset-left, 0px)) 36px;
   font: 400 12px / 1.5 var(--font-mono);
   color: var(--muted);
 }

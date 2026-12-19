@@ -51,19 +51,30 @@ const CallTrace = () => {
     };
   }, [play]);
 
+  const total = START_MS + callTrace.length * STEP_MS;
+
   return (
-    <figure className="trace" ref={root} aria-label="Example call trace from the calling platform">
+    <figure className={`trace${running ? " trace--run" : ""}`} ref={root} aria-label="Example call trace from the calling platform">
       <div className="trace__bar">
-        <span>call trace · inbound · example</span>
+        <span className="trace__title">call_trace</span>
+        <span className="trace__chip">illustrative timings</span>
         <button type="button" className="trace__replay" onClick={play} disabled={running}>
           {running ? "Running" : "Replay"}
         </button>
+      </div>
+      <div className="trace__pb" aria-hidden="true">
+        <i style={running ? {animationDuration: `${total}ms`} : undefined} />
+      </div>
+      <div className="trace__wave" aria-hidden="true">
+        {Array.from({length: 38}, (_, i) => (
+          <i key={i} />
+        ))}
       </div>
       <ol>
         {callTrace.map((step, i) => (
           <li key={step.t} className={i < shown ? "" : "pending"}>
             <span className="trace__t">{step.t}</span>
-            <span className="trace__tag">{step.tag}</span>
+            <span className={`trace__tag trace__tag--${["SIP", "Handoff", "DTMF"].includes(step.tag) ? "hot" : "cool"}`}>{step.tag}</span>
             <span className="trace__text">{step.text}</span>
             <span className="trace__ms">{step.ms}</span>
           </li>

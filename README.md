@@ -1,8 +1,8 @@
-# sadiq-ai.dev
+# sadiq-ai.me
 
-Personal portfolio and resume site for Sadiq Hasan — AI Engineer building Generative AI retrieval and agent systems.
+Personal portfolio and resume site for Sadiq Hasan — AI & Agentic Engineer building backends, integrations and Generative AI agent systems.
 
-**Live:** [sadiq-ai.dev](https://sadiq-ai.dev)
+**Live:** [sadiq-ai.me](https://sadiq-ai.me)
 
 ## Stack
 
