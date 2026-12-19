@@ -81,7 +81,7 @@ const ContactSection = () => {
           <div>
             <dt>Résumé</dt>
             <dd>
-              <a href={greeting.resumeLink} download="md_sadiq_hasan_ansari_resume.pdf" onClick={e => (e.currentTarget.download = resumeFileName())}>
+              <a href={greeting.resumeLink} download={resumeFileName}>
                 Download PDF
               </a>
             </dd>

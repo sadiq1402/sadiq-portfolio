@@ -37,12 +37,8 @@ const about = {
   ]
 };
 
-// local date, so the download name changes each day without a rebuild
-const resumeFileName = () => {
-  const d = new Date();
-  const pad = n => String(n).padStart(2, "0");
-  return `md_sadiq_hasan_ansari_resume_${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}.pdf`;
-};
+// file name the browser saves the résumé as
+const resumeFileName = "md_sadiq_hasan_ansari.pdf";
 
 const skillCategories = [
   {

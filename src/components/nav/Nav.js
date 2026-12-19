@@ -83,7 +83,7 @@ const Nav = () => {
           </a>
         ))}
         <div className="nav__menu-foot">
-          <a href={greeting.resumeLink} download="md_sadiq_hasan_ansari_resume.pdf" onClick={e => (e.currentTarget.download = resumeFileName())}>
+          <a href={greeting.resumeLink} download={resumeFileName}>
             Résumé
           </a>
           <button type="button" onClick={changeTheme}>
