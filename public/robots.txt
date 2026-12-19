@@ -2,4 +2,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://sadiq-ai.dev/sitemap.xml
+Sitemap: https://sadiq-ai.me/sitemap.xml
