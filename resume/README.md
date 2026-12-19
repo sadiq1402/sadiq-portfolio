@@ -4,7 +4,7 @@
 
 ```bash
 tectonic resume.tex
-cp resume.pdf ../public/resume.pdf
+cp resume.pdf ../public/md_sadiq_hasan_ansari.pdf
 ```
 
 Requires [tectonic](https://tectonic-typesetting.github.io/) (`sudo pacman -S tectonic` on Arch).

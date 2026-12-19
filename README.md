@@ -34,7 +34,7 @@ npm run build  # production build
 - `src/containers/` — page sections
 - `src/components/` — shared UI components
 - `src/theme.scss` — color tokens (light/dark mode)
-- `resume/resume.tex` — LaTeX resume source; compile with `tectonic resume.tex`, then copy the output to `public/resume.pdf` (see `resume/README.md`)
+- `resume/resume.tex` — LaTeX resume source; compile with `tectonic resume.tex`, then copy the output to `public/md_sadiq_hasan_ansari.pdf` (Vercel names the download after this file, so keep the name) (see `resume/README.md`)
 - `public/` — static assets, SEO meta, sitemap
 
 ## Deployment

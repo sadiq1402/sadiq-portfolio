@@ -4,6 +4,11 @@
       "source": "/cv",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/resume.pdf",
+      "destination": "/md_sadiq_hasan_ansari.pdf",
+      "permanent": false
     }
   ]
 }

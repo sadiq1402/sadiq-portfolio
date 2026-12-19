@@ -9,7 +9,7 @@ const greeting = {
   headline: ["AI & Agentic Engineer", "building backends and", "agents that hold up in", "production."],
   intro:
     "I'm a software engineer at Vsynergize AI in Pune, building backend services, REST APIs and third-party integrations in Python, plus the voice and RAG agents on top of them.",
-  resumeLink: "/resume.pdf"
+  resumeLink: "/md_sadiq_hasan_ansari.pdf"
 };
 
 const socialMediaLinks = {
