@@ -150,7 +150,7 @@ const experience = [
   {
     role: "Backend Developer",
     company: "Scientific Knowledge For Youth Foundation (SKY)",
-    dateLoc: "Nov 2024 – May 2025 · Remote",
+    dateLoc: "Nov 2023 – May 2025 · Remote",
     bullets: [
       "Developed and maintained the production backend infrastructure on AWS, ensuring reliable deployment, scalability and low-latency performance for core application services.",
       "Designed and built a Retrieval-Augmented Generation (RAG) customer-facing chatbot to automate user inquiries, with document ingestion, semantic retrieval and LLM-powered, context-grounded responses.",
