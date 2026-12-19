@@ -1,0 +1,117 @@
+\documentclass[10pt,letterpaper]{article}
+
+% Page geometry and typography
+\usepackage[letterpaper,top=0.40in,bottom=0.30in,left=0.68in,right=0.68in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{ragged2e}
+
+\definecolor{accent}{RGB}{0,91,170}
+\definecolor{muted}{RGB}{135,135,135}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\familydefault}{\rmdefault}
+
+% Section headings with thin rule
+\titleformat{\section}
+  {\normalfont\large\bfseries}
+  {}{0pt}{}
+  [\vspace{-3pt}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+
+\setlist[itemize]{leftmargin=0.36in,label=\raisebox{0.15ex}{\small$\circ$},
+  itemsep=0pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+
+\newcommand{\skill}[2]{\textbf{#1:} #2\par}
+\newcommand{\entryhead}[3]{%
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{3.2in}@{}}
+    \textbf{#1} & \\[-1pt]
+    \textit{#2} & \textit{#3}
+  \end{tabularx}\vspace{-2pt}
+}
+
+\begin{document}
+\fontsize{9.5}{11.4}\selectfont
+
+% Header
+\begin{center}
+  {\fontsize{25}{28}\selectfont MD SADIQ HASAN ANSARI}\\[-1pt]
+  {\color{accent}\textbf{AI \& Agentic Engineer}}\quad
+  {\color{muted}Backend \& API Integrations \;·\; Python \;·\; TypeScript}\\[5pt]
+  \small
+  \faMapMarker*\ Pune, India
+  \quad \faEnvelope\ \href{mailto:eth.sadiq@gmail.com}{eth.sadiq@gmail.com}
+  \quad \faPhone\ +91 85538 09556
+  \quad \faLinkedin\ \href{https://linkedin.com/in/sadiq-hasan-in}{sadiq-hasan-in}
+  \quad \faGithub\ \href{https://github.com/sadiq1402}{sadiq1402}
+  \quad \faGlobe\ \href{https://sadiq-ai.me}{sadiq-ai.me}
+\end{center}
+\vspace{-5pt}
+
+\section{Summary}
+\justifying
+\setlength{\parindent}{0pt}
+Software engineer based in Pune, building \textbf{backend services}, \textbf{REST APIs} and \textbf{third-party integrations} in \textbf{Python}, with \textbf{TypeScript} project experience. Integrated Razorpay, Stripe, Plivo and LiveKit, backed by automated testing. Interested in reliable data infrastructure that runs unattended.
+
+\section{Skills}
+\skill{Languages}{Python, JavaScript, TypeScript, SQL}
+\skill{Generative AI \& LLMs}{LLM Integration, Prompt Engineering, RAG (Retrieval-Augmented Generation), Multi-Provider LLM Orchestration, LangChain, OpenAI API, AWS Bedrock, Conversational AI, AI Agents \& Chatbots, Agentic Workflows, Workflow Automation, Multi-Agent Handoff, Model Context Protocol (MCP), Strands Agents SDK, Voice AI}
+\skill{Voice \& Telephony}{SIP, SIP Trunking, Inbound \& Outbound Calling, Call Transfers, DTMF, Plivo, LiveKit, Ultravox, AssemblyAI, Deepgram, ElevenLabs, Sarvam AI, Twilio}
+\skill{Machine Learning}{Scikit-learn, TensorFlow, Pandas, NumPy, Feature Engineering, Supervised \& Unsupervised Learning}
+\skill{Backend, APIs \& Auth}{FastAPI, Node.js, Express.js, REST APIs, Microservices, WebSockets, Razorpay, Stripe, Zoho CRM, AWS Cognito, JWT, OAuth, Role-Based Access Control}
+\skill{Cloud \& MLOps}{AWS (Lambda, API Gateway, SQS, S3, ECS, Bedrock, CodeBuild, CodeDeploy, CodePipeline), Serverless Architecture, Docker, CI/CD, Model Deployment, Offline \& Online Evals, Error Analysis, Golden Datasets}
+\skill{Observability}{Langfuse, OpenTelemetry, Sentry, LLM Tracing, Token \& Cost Monitoring, Latency Monitoring}
+\skill{Databases \& Tools}{PostgreSQL, SQLAlchemy, Alembic, MongoDB, Redis, SQLite, Vector Databases (Qdrant), Git, GitHub, Linux}
+
+\section{Experience}
+\entryhead{AI Engineer}{Vsynergize AI}{Aug 2025 -- Present}
+\begin{itemize}
+  \item Lead backend development of a multi-role \textbf{EdTech LMS platform} (\textbf{FastAPI, PostgreSQL, AWS Lambda}): \textbf{500+ REST endpoints}, \textbf{90K+ lines} of Python, 5 user roles, \textbf{2,100+ automated tests}.
+  \item Integrated \textbf{Razorpay} and \textbf{Stripe} subscription billing into the LMS platform.
+  \item Architect \textbf{REST APIs} and event-driven \textbf{microservices} with FastAPI, AWS Lambda, API Gateway, \textbf{SQS} and \textbf{Redis} for fault-tolerant, real-time processing.
+  \item Built core AI and the SIP layer of a calling platform integrating \textbf{Plivo} and \textbf{LiveKit}: SIP trunking, inbound/outbound agents, DTMF transfers, multi-agent handoff; \textbf{400+ tests}.
+  \item Engineered an \textbf{Insurance Claim Status AI Agent} that retrieves insurer data and generates structured summaries to automate customer interactions.
+  \item Build and deploy LLM-powered agents in Python for enterprise workflows, serving \textbf{1000+ concurrent} interactions at low latency.
+  \item Develop retrieval-and-summarization pipelines on \textbf{AWS Bedrock} for transcript intelligence and structured summaries.
+\end{itemize}
+\vspace{1pt}
+\entryhead{Generative AI Research Intern}{Annam AI, IIT Ropar}{May 2025 -- July 2025}
+\begin{itemize}
+  \item Built \textbf{PRAGATI-AI}, helping farmers improve crop yield through pollination monitoring, in \textbf{Python} (Scikit-learn, TensorFlow).
+  \item Owned data preprocessing, model development, evaluation and research documentation.
+\end{itemize}
+
+\vspace{1pt}
+\entryhead{Backend Developer}{Scientific Knowledge For Youth Foundation (SKY) \;·\; Remote}{Nov 2024 -- May 2025}
+\begin{itemize}
+  \item Developed and maintained the production backend infrastructure on \textbf{AWS}, ensuring reliable deployment, scalability and low-latency performance for core application services.
+  \item Designed and built a \textbf{Retrieval-Augmented Generation (RAG)} customer-facing chatbot to automate user inquiries, with document ingestion, semantic retrieval and LLM-powered, context-grounded responses.
+  \item Engineered and maintained \textbf{RESTful APIs} powering platform features and internal workflows, with structured validation and error handling.
+  \item Contributed to end-to-end \textbf{data migration}, writing scripts and validation checks to safely transfer and normalize legacy datasets into production databases.
+\end{itemize}
+
+\section{Projects}
+\textbf{MiloJulo} (solo, pre-launch beta) --- Intent-first social discovery app for Pune. \textbf{React Native} and \textbf{TypeScript} on \textbf{Supabase} (Postgres, \textbf{RLS}, Realtime) with Cloudflare R2 media: 11K+ lines of TypeScript, 17 migrations, 28 automated RLS tests in CI.
+
+\section{Education}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{3.2in}@{}}
+\textbf{Indian Institute of Technology, Madras} & \textit{Sept 2022 -- March 2026}\\[-1pt]
+\textit{Bachelor of Science in Data Science} &
+\end{tabularx}
+\begin{itemize}
+  \item Coursework: Deep Learning, Machine Learning, Data Visualization, Managerial Economics.\hfill CGPA: 7.11/10
+\end{itemize}
+
+\end{document}
