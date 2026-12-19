@@ -154,14 +154,15 @@
 .stage__ph {
   position: absolute;
   inset: 0;
-  clip-path: inset(-80px -60px 0 -60px round 0 0 270px 270px);
-  clip-path: inset(-80px -60px 0 -60px round 0 0 50cqw 50cqw);
+  /* same circle as the disc (full width, bottom aligned with it) so the figure is cropped by the bubble's edge; the head may rise above it */
+  clip-path: inset(-80px 0 -52px 0 round 0 0 270px 270px);
+  clip-path: inset(-80px 0 -8% 0 round 0 0 50cqw 50cqw);
 }
 
 .stage__disc {
   position: absolute;
   right: 0;
-  bottom: 0;
+  bottom: -8%;
   left: 0;
   aspect-ratio: 1 / 1;
   border-radius: 50%;
@@ -179,7 +180,7 @@
 .stage__me {
   position: absolute;
   right: 0;
-  bottom: 0;
+  bottom: -8%;
   left: 0;
   width: 72.6%;
   height: auto;
