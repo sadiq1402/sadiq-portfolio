@@ -2,7 +2,7 @@ import React, {useContext, useEffect, useState} from "react";
 import StyleContext from "../../contexts/StyleContext";
 import {useScrollSpy} from "../../hooks/useScrollSpy";
 import {greeting, resumeFileName} from "../../portfolio";
-import {Arrow, Moon, Sun} from "../icons/Icons";
+import {Arrow, Download, Moon, Sun} from "../icons/Icons";
 import "./Nav.scss";
 
 const links = [
@@ -56,6 +56,12 @@ const Nav = () => {
           <button type="button" className="nav__icon nav__theme" onClick={changeTheme} aria-label={themeLabel}>
             {themeIcon}
           </button>
+          <a className="btn btn--line nav__resume" href={greeting.resumeLink} download={resumeFileName} aria-label="Download résumé (PDF)">
+            <span>Résumé</span>
+            <i aria-hidden="true">
+              <Download />
+            </i>
+          </a>
           <a className="btn btn--soft nav__cta" href="#contact">
             Contact me
             <i aria-hidden="true">
